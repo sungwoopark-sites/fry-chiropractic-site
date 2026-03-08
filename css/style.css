@@ -1,0 +1,116 @@
+/* ============================================
+   Fry Chiropractic – Main Stylesheet
+   Supplemental styles loaded non-critically
+   ============================================ */
+
+/* ── SCROLL BAR ── */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #f1f5f9; }
+::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #64748b; }
+
+/* ── SELECTION ── */
+::selection { background: rgba(45,138,122,0.2); color: #1a4a6b; }
+
+/* ── FOCUS STYLES ── */
+:focus-visible {
+  outline: 2px solid #2d8a7a;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ── SKIP LINK ── */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: 1rem;
+  background: #1a4a6b;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0 0 8px 8px;
+  text-decoration: none;
+  font-weight: 600;
+  z-index: 9999;
+  transition: top 0.2s;
+}
+
+.skip-link:focus { top: 0; }
+
+/* ── HEADER SCROLL STATE ── */
+.site-header.scrolled {
+  box-shadow: 0 2px 20px rgba(26,74,107,0.1);
+}
+
+/* ── ACTIVE NAV LINK ── */
+.nav-links a.active {
+  color: #2d8a7a;
+  background: #e8f4f1;
+}
+
+/* ── SECTION DIVIDERS ── */
+.wave-divider {
+  overflow: hidden;
+  line-height: 0;
+}
+
+.wave-divider svg {
+  display: block;
+  width: 100%;
+  height: 60px;
+}
+
+/* ── BACK TO TOP ── */
+.back-to-top {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 48px;
+  height: 48px;
+  background: #2d8a7a;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(45,138,122,0.4);
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.3s, transform 0.3s, background 0.3s;
+  z-index: 900;
+}
+
+.back-to-top:hover { background: #1a4a6b; }
+.back-to-top.visible { opacity: 1; transform: translateY(0); }
+
+.back-to-top svg {
+  width: 20px;
+  height: 20px;
+  stroke: white;
+  fill: none;
+  stroke-width: 2.5;
+}
+
+/* ── PRINT STYLES ── */
+@media print {
+  .site-header,
+  .mobile-nav,
+  .hamburger,
+  .back-to-top,
+  .hero-actions,
+  .contact-form-wrap { display: none !important; }
+
+  body { font-size: 12pt; color: #000; }
+  a { color: #000; }
+  section { padding: 1rem 0; }
+}
+
+/* ── REDUCED MOTION ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

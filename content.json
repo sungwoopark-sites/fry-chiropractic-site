@@ -1,0 +1,137 @@
+{
+  "business": {
+    "name": "Fry Chiropractic",
+    "practiceFullName": "Fox Chiropractic & Sports Rehab",
+    "tagline": "Providing Quality Care to South Orange County",
+    "heroHeadline": "Your Pain-Free Life, Just Around the Corner",
+    "heroSubheadline": "Expert chiropractic care with over 25 years of experience serving San Juan Capistrano and South Orange County.",
+    "phone": "(949) 830-3539",
+    "email": "dcfrydc@gmail.com",
+    "address": {
+      "street": "31501 Rancho Viejo Road, Suite 102",
+      "city": "San Juan Capistrano",
+      "state": "CA",
+      "zip": "92675",
+      "full": "31501 Rancho Viejo Road, Suite 102, San Juan Capistrano, CA 92675"
+    },
+    "hours": {
+      "weekdays": "Monday–Friday: 9:30 AM – 6:00 PM",
+      "weekend": "Saturday–Sunday: Closed"
+    },
+    "social": {
+      "facebook": "https://www.facebook.com/DanielFryDC/",
+      "linkedin": "https://www.linkedin.com/in/danielfrydc"
+    },
+    "serviceAreas": ["San Juan Capistrano", "San Clemente", "Dana Point", "Mission Viejo"]
+  },
+  "doctor": {
+    "name": "Dr. Daniel Fry, D.C.",
+    "shortName": "Dr. Fry",
+    "credentials": ["D.C.", "FIACA", "QME"],
+    "experience": "Over 25 years",
+    "education": [
+      "California State University, Northridge (Athletic Scholarship)",
+      "San Diego State University",
+      "Cleveland Chiropractic College, Los Angeles – Graduated 1985"
+    ],
+    "specializations": [
+      "Fellowship in Acupuncture – Fellow of the International Academy of Clinical Acupuncture (FIACA)",
+      "Workers' Compensation – Certified Industrial Disability Examiner",
+      "Qualified Medical Evaluator (QME) – California State Division of Workers Compensation"
+    ],
+    "focus": "Nutritional Medicine and Sports-Related Injuries",
+    "bio": "Dr. Daniel Fry graduated from Cleveland Chiropractic College in Los Angeles in 1985, following his studies at California State University, Northridge and San Diego State University. After practicing in Woodland Hills for 7 years, he relocated to South Orange County in 1992, where he has been serving patients for over 25 years. Dr. Fry holds a Fellowship in Acupuncture and is a Qualified Medical Evaluator appointed by the California State Division of Workers Compensation.",
+    "practicePhilosophy": "Chiropractic care is more than just making the pain disappear. It is about learning, understanding and taking care of your body to improve your quality of life."
+  },
+  "services": [
+    {
+      "name": "Adjustments & Manipulation",
+      "description": "Precise chiropractic spinal adjustments to restore proper alignment, relieve pain, and improve function.",
+      "icon": "spine"
+    },
+    {
+      "name": "Pain Relief & Neuropathy",
+      "description": "Targeted treatment for nerve-related pain conditions including neuropathy, offering lasting relief without drugs.",
+      "icon": "nerve"
+    },
+    {
+      "name": "Spinal Decompression",
+      "description": "Advanced DRX9000 spinal decompression therapy for disc herniations, sciatica, and chronic back pain.",
+      "icon": "decompress"
+    },
+    {
+      "name": "Therapeutic Massage",
+      "description": "Professional massage therapy to reduce muscle tension, improve circulation, and complement chiropractic care.",
+      "icon": "massage"
+    },
+    {
+      "name": "Physical Therapy Modalities",
+      "description": "Ultrasound, interferential electro-therapy, electrical muscle stimulation, and cold laser therapy.",
+      "icon": "therapy"
+    },
+    {
+      "name": "Synaptic Pain Management",
+      "description": "FDA-cleared non-invasive, drug-free technology for acute and chronic pain relief – safe, effective, and without side effects.",
+      "icon": "pain"
+    },
+    {
+      "name": "Custom Foot Orthotics",
+      "description": "Personalized orthotic devices crafted for your unique foot structure to support alignment and reduce pain.",
+      "icon": "orthotics"
+    },
+    {
+      "name": "Nutritional Counseling",
+      "description": "Dietary guidance and nutritional medicine to support healing, wellness, and long-term health goals.",
+      "icon": "nutrition"
+    },
+    {
+      "name": "Cryotherapy",
+      "description": "Cold therapy treatments to reduce inflammation, speed recovery, and relieve pain.",
+      "icon": "cryo"
+    },
+    {
+      "name": "Spinal/Postural Bracing",
+      "description": "Custom support devices to improve spinal alignment and posture during recovery.",
+      "icon": "brace"
+    }
+  ],
+  "injuries": [
+    "Sports Injuries",
+    "Auto Injuries",
+    "Workers Compensation Claims",
+    "Personal Injuries",
+    "Back and Neck Pain"
+  ],
+  "testimonials": [
+    {
+      "name": "Donna Vigil, R.N.",
+      "quote": "Dr. Fry is compassionate, competent and has extensive knowledge in alternative medicine."
+    },
+    {
+      "name": "Mary A.",
+      "quote": "Within just a few treatments with the SynaptiGenics device, I noticed dramatic reduction in overall pain."
+    },
+    {
+      "name": "Trudy B., School Administrator SVUSD",
+      "quote": "My chiropractor for more than 20 years, I trust his judgment."
+    },
+    {
+      "name": "Mike B., Retired Firefighter",
+      "quote": "He is friendly, knowledgeable and caring. He takes the time to listen."
+    },
+    {
+      "name": "Rich K., Firefighter OCFA",
+      "quote": "Once he is completed with adjusting my spine I feel well balanced, energetic."
+    },
+    {
+      "name": "Jeannie Gonzalez",
+      "quote": "He is not only very knowledgeable, but he conveys information clearly."
+    }
+  ],
+  "practice": {
+    "mission": "State-of-the-art facility for the highest quality chiropractic care available. We welcome patients as if they were family.",
+    "insurance": "Staff submits forms and maximizes patient benefits.",
+    "payment": "Accepts cash, check, and major credit cards.",
+    "newPatients": "Appointments available and welcomed for new patients."
+  }
+}

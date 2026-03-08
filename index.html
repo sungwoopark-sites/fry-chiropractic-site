@@ -1,0 +1,1753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fry Chiropractic | San Juan Capistrano, CA | (949) 830-3539</title>
+  <meta name="description" content="Dr. Daniel Fry, D.C. provides expert chiropractic care in San Juan Capistrano. Over 25 years serving South Orange County. Call (949) 830-3539.">
+  <meta name="keywords" content="chiropractor San Juan Capistrano, chiropractic care Orange County, Dr. Daniel Fry, back pain relief, spinal decompression, sports injury">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fry-chiropractic-site.vercel.app">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Fry Chiropractic | San Juan Capistrano, CA">
+  <meta property="og:description" content="Expert chiropractic care with over 25 years of experience. Serving San Juan Capistrano and South Orange County.">
+  <meta property="og:image" content="https://fry-chiropractic-site.vercel.app/assets/images/hero.webp">
+  <meta property="og:url" content="https://fry-chiropractic-site.vercel.app">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/favicon.ico">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap"></noscript>
+
+  <!-- Animations CSS (non-blocking) -->
+  <link rel="stylesheet" href="css/animations.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="css/animations.css"></noscript>
+
+  <!-- Critical CSS inline -->
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --primary: #1a4a6b;
+      --primary-light: #235b85;
+      --teal: #2d8a7a;
+      --teal-light: #57c6b6;
+      --accent: #e8f4f1;
+      --text: #1e2d3a;
+      --text-light: #4a6070;
+      --white: #ffffff;
+      --gray-50: #f8fafb;
+      --gray-100: #eef2f5;
+      --border: #d0dce6;
+      --shadow: 0 4px 24px rgba(26,74,107,0.10);
+      --shadow-lg: 0 12px 40px rgba(26,74,107,0.16);
+      --radius: 12px;
+      --radius-lg: 20px;
+      --transition: 0.3s ease;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── HEADER ── */
+    .site-header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 clamp(1rem, 4vw, 2rem);
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .logo img {
+      height: 44px;
+      width: auto;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.2;
+    }
+
+    .logo-tagline {
+      font-size: 0.7rem;
+      color: var(--teal);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+
+    /* ── NAV ── */
+    .site-nav { display: flex; align-items: center; gap: 2rem; }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 0.25rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text);
+      font-size: 0.9rem;
+      font-weight: 500;
+      padding: 0.5rem 0.75rem;
+      border-radius: 8px;
+      transition: color var(--transition), background var(--transition);
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+      background: var(--accent);
+    }
+
+    .nav-cta {
+      background: var(--teal);
+      color: var(--white) !important;
+      padding: 0.55rem 1.25rem !important;
+      border-radius: 50px !important;
+      font-weight: 600 !important;
+      transition: background var(--transition), transform var(--transition) !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--primary) !important;
+      transform: translateY(-1px);
+    }
+
+    /* ── HAMBURGER ── */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+      border-radius: 8px;
+      transition: background var(--transition);
+    }
+
+    .hamburger:hover { background: var(--gray-100); }
+
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--text);
+      border-radius: 2px;
+      transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    .hamburger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.active span:nth-child(2) { opacity: 0; }
+    .hamburger.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* Mobile nav */
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      top: 72px; left: 0; right: 0;
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 1.5rem 1.5rem;
+      z-index: 999;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .mobile-nav.open { display: block; }
+
+    .mobile-nav ul { list-style: none; }
+
+    .mobile-nav li { border-bottom: 1px solid var(--gray-100); }
+
+    .mobile-nav a {
+      display: block;
+      text-decoration: none;
+      color: var(--text);
+      font-size: 1rem;
+      font-weight: 500;
+      padding: 0.9rem 0;
+      transition: color var(--transition);
+    }
+
+    .mobile-nav a:hover { color: var(--primary); }
+
+    .mobile-nav .mobile-cta {
+      display: block;
+      text-align: center;
+      margin-top: 1rem;
+      background: var(--teal);
+      color: var(--white);
+      padding: 0.85rem;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 1rem;
+    }
+
+    /* ── HERO ── */
+    #hero {
+      min-height: 100svh;
+      background: linear-gradient(135deg, var(--primary) 0%, #1e5f82 40%, var(--teal) 100%);
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding-top: 72px;
+    }
+
+    #hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Ccircle cx='30' cy='30' r='20'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") center/60px;
+      pointer-events: none;
+    }
+
+    .hero-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: clamp(3rem, 8vw, 6rem) clamp(1rem, 4vw, 2rem);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      width: 100%;
+    }
+
+    .hero-content { color: var(--white); }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.15);
+      color: rgba(255,255,255,0.95);
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 50px;
+      padding: 0.4rem 1rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-badge svg {
+      width: 14px;
+      height: 14px;
+      fill: var(--teal-light);
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.2rem, 5vw, 3.6rem);
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 1.25rem;
+      color: var(--white);
+    }
+
+    .hero-title em {
+      font-style: normal;
+      color: var(--teal-light);
+    }
+
+    .hero-desc {
+      font-size: clamp(1rem, 1.5vw, 1.15rem);
+      color: rgba(255,255,255,0.85);
+      line-height: 1.75;
+      margin-bottom: 2rem;
+      max-width: 480px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--white);
+      color: var(--primary);
+      padding: 0.85rem 1.75rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: transform var(--transition), box-shadow var(--transition);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    }
+
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(0,0,0,0.3); }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 2px solid rgba(255,255,255,0.6);
+      color: var(--white);
+      padding: 0.85rem 1.75rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background var(--transition), border-color var(--transition);
+    }
+
+    .btn-outline:hover { background: rgba(255,255,255,0.1); border-color: var(--white); }
+
+    .hero-stats {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .hero-stat {
+      text-align: center;
+    }
+
+    .hero-stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--teal-light);
+      line-height: 1;
+    }
+
+    .hero-stat-label {
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.75);
+      letter-spacing: 0.03em;
+      margin-top: 4px;
+    }
+
+    .hero-card {
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      color: var(--white);
+    }
+
+    .hero-card-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-card-icon {
+      width: 48px;
+      height: 48px;
+      background: rgba(255,255,255,0.15);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-card-icon svg { width: 24px; height: 24px; stroke: var(--teal-light); fill: none; stroke-width: 2; }
+
+    .hero-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+    }
+
+    .hero-card-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .hero-card-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.9);
+    }
+
+    .hero-card-list li::before {
+      content: '';
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--teal-light);
+      flex-shrink: 0;
+    }
+
+    .hero-hours {
+      margin-top: 1.25rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      font-size: 0.875rem;
+      color: rgba(255,255,255,0.8);
+    }
+
+    .hero-hours strong { color: var(--white); }
+
+    /* ── SECTIONS COMMON ── */
+    section { padding: clamp(4rem, 8vw, 7rem) clamp(1rem, 4vw, 2rem); }
+
+    .section-inner { max-width: 1200px; margin: 0 auto; }
+
+    .section-label {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--teal);
+      border-radius: 50px;
+      padding: 0.35rem 1rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+
+    .section-desc {
+      font-size: 1.05rem;
+      color: var(--text-light);
+      max-width: 600px;
+      line-height: 1.75;
+    }
+
+    .section-header { margin-bottom: 3rem; }
+
+    /* ── SERVICES ── */
+    #services { background: var(--gray-50); }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      transition: box-shadow var(--transition), transform var(--transition), border-color var(--transition);
+    }
+
+    .service-card:hover {
+      box-shadow: var(--shadow);
+      transform: translateY(-3px);
+      border-color: var(--teal-light);
+    }
+
+    .service-icon {
+      width: 52px;
+      height: 52px;
+      background: linear-gradient(135deg, var(--accent), #d4eee9);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.1rem;
+    }
+
+    .service-icon svg {
+      width: 26px;
+      height: 26px;
+      stroke: var(--teal);
+      fill: none;
+      stroke-width: 1.8;
+    }
+
+    .service-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      color: var(--primary);
+      margin-bottom: 0.6rem;
+    }
+
+    .service-card p {
+      font-size: 0.88rem;
+      color: var(--text-light);
+      line-height: 1.65;
+    }
+
+    /* ── CONDITIONS ── */
+    #conditions { background: var(--white); }
+
+    .conditions-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .conditions-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .conditions-list li {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem 1.25rem;
+      background: var(--gray-50);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      font-weight: 500;
+      color: var(--text);
+      transition: background var(--transition), border-color var(--transition);
+    }
+
+    .conditions-list li:hover {
+      background: var(--accent);
+      border-color: var(--teal-light);
+    }
+
+    .conditions-list li svg {
+      width: 20px;
+      height: 20px;
+      stroke: var(--teal);
+      fill: none;
+      stroke-width: 2;
+      flex-shrink: 0;
+    }
+
+    .philosophy-card {
+      background: linear-gradient(135deg, var(--primary), var(--teal));
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .philosophy-card::before {
+      content: '\201C';
+      position: absolute;
+      top: -10px;
+      left: 20px;
+      font-family: 'Playfair Display', serif;
+      font-size: 8rem;
+      color: rgba(255,255,255,0.12);
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .philosophy-card blockquote {
+      font-size: 1.1rem;
+      line-height: 1.75;
+      color: rgba(255,255,255,0.95);
+      font-style: italic;
+      margin-bottom: 1.5rem;
+      position: relative;
+    }
+
+    .philosophy-card cite {
+      font-style: normal;
+      font-size: 0.9rem;
+      color: var(--teal-light);
+      font-weight: 600;
+    }
+
+    .areas-served {
+      margin-top: 1.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .areas-served p {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.7);
+      margin-bottom: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 600;
+    }
+
+    .area-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .area-tag {
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.25);
+      color: var(--white);
+      padding: 0.3rem 0.75rem;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+
+    /* ── ABOUT ── */
+    #about { background: var(--gray-50); }
+
+    .about-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .about-image-wrap {
+      position: relative;
+    }
+
+    .about-image-card {
+      background: linear-gradient(145deg, var(--primary), var(--teal));
+      border-radius: var(--radius-lg);
+      aspect-ratio: 3/4;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      text-align: center;
+      padding: 2rem;
+    }
+
+    .about-image-avatar {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.5rem;
+      border: 3px solid rgba(255,255,255,0.4);
+    }
+
+    .about-image-avatar svg {
+      width: 56px;
+      height: 56px;
+      stroke: rgba(255,255,255,0.9);
+      fill: none;
+      stroke-width: 1.5;
+    }
+
+    .about-image-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .about-image-title {
+      font-size: 0.85rem;
+      color: var(--teal-light);
+      font-weight: 600;
+      letter-spacing: 0.05em;
+    }
+
+    .about-float {
+      position: absolute;
+      bottom: -1.5rem;
+      right: -1.5rem;
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 1rem 1.25rem;
+      box-shadow: var(--shadow-lg);
+      text-align: center;
+      min-width: 120px;
+    }
+
+    .about-float-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: var(--teal);
+      line-height: 1;
+      font-weight: 700;
+    }
+
+    .about-float-text {
+      font-size: 0.72rem;
+      color: var(--text-light);
+      margin-top: 4px;
+    }
+
+    .about-credentials {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin: 2rem 0;
+    }
+
+    .credential-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      padding: 1rem;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    .credential-icon {
+      width: 40px;
+      height: 40px;
+      background: var(--accent);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .credential-icon svg {
+      width: 20px;
+      height: 20px;
+      stroke: var(--teal);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .credential-text h4 {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 2px;
+    }
+
+    .credential-text p {
+      font-size: 0.8rem;
+      color: var(--text-light);
+    }
+
+    .education-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    .education-list li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.88rem;
+      color: var(--text-light);
+    }
+
+    .education-list li::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--teal);
+      flex-shrink: 0;
+    }
+
+    /* ── TESTIMONIALS ── */
+    #testimonials { background: linear-gradient(135deg, var(--primary) 0%, var(--teal) 100%); }
+
+    #testimonials .section-label {
+      background: rgba(255,255,255,0.15);
+      color: rgba(255,255,255,0.9);
+    }
+
+    #testimonials .section-title { color: var(--white); }
+    #testimonials .section-desc { color: rgba(255,255,255,0.8); }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .testimonial-card {
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      transition: background var(--transition);
+    }
+
+    .testimonial-card:hover { background: rgba(255,255,255,0.15); }
+
+    .testimonial-stars {
+      display: flex;
+      gap: 3px;
+      margin-bottom: 1rem;
+    }
+
+    .testimonial-stars svg {
+      width: 16px;
+      height: 16px;
+      fill: #fbbf24;
+    }
+
+    .testimonial-quote {
+      font-size: 0.92rem;
+      color: rgba(255,255,255,0.92);
+      line-height: 1.7;
+      font-style: italic;
+      margin-bottom: 1.25rem;
+    }
+
+    .testimonial-author {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--teal-light);
+    }
+
+    /* ── CONTACT ── */
+    #contact { background: var(--white); }
+
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 4rem;
+    }
+
+    .contact-info-card {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .info-item {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+
+    .info-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--accent);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .info-icon svg {
+      width: 22px;
+      height: 22px;
+      stroke: var(--teal);
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .info-content h4 {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-light);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 4px;
+    }
+
+    .info-content p, .info-content a {
+      font-size: 0.95rem;
+      color: var(--text);
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .info-content a:hover { color: var(--teal); }
+
+    .hours-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.88rem;
+      color: var(--text-light);
+    }
+
+    .hours-row.open { color: var(--text); font-weight: 500; }
+
+    .insurance-note {
+      background: var(--accent);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.25rem;
+      font-size: 0.85rem;
+      color: var(--text-light);
+      line-height: 1.6;
+    }
+
+    .insurance-note strong { color: var(--primary); }
+
+    /* ── FORM ── */
+    .contact-form-wrap {
+      background: var(--gray-50);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 2.5rem;
+    }
+
+    .contact-form-wrap h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .contact-form-wrap > p {
+      font-size: 0.88rem;
+      color: var(--text-light);
+      margin-bottom: 1.75rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.25rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.4rem;
+      letter-spacing: 0.02em;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.9rem;
+      color: var(--text);
+      background: var(--white);
+      transition: border-color var(--transition), box-shadow var(--transition);
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--teal);
+      box-shadow: 0 0 0 3px rgba(45,138,122,0.12);
+    }
+
+    .form-group textarea { resize: vertical; min-height: 120px; }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+    .btn-submit {
+      width: 100%;
+      background: var(--teal);
+      color: var(--white);
+      border: none;
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background var(--transition), transform var(--transition);
+      margin-top: 0.5rem;
+    }
+
+    .btn-submit:hover {
+      background: var(--primary);
+      transform: translateY(-1px);
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--primary);
+      color: rgba(255,255,255,0.8);
+      padding: 3rem clamp(1rem, 4vw, 2rem) 2rem;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 3rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .footer-brand p {
+      font-size: 0.88rem;
+      line-height: 1.7;
+      margin-top: 1rem;
+      color: rgba(255,255,255,0.65);
+    }
+
+    .footer-logo-text {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+    .footer-logo-sub {
+      font-size: 0.75rem;
+      color: var(--teal-light);
+      letter-spacing: 0.05em;
+    }
+
+    .footer-col h4 {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 1rem;
+    }
+
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+
+    .footer-col a {
+      text-decoration: none;
+      color: rgba(255,255,255,0.75);
+      font-size: 0.88rem;
+      transition: color var(--transition);
+    }
+
+    .footer-col a:hover { color: var(--teal-light); }
+
+    .footer-contact-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.75);
+      margin-bottom: 0.75rem;
+    }
+
+    .footer-contact-row svg {
+      width: 14px; height: 14px;
+      stroke: var(--teal-light);
+      fill: none; stroke-width: 2;
+      flex-shrink: 0;
+    }
+
+    .footer-divider {
+      border: none;
+      border-top: 1px solid rgba(255,255,255,0.12);
+      margin-bottom: 1.5rem;
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.45);
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 0.75rem;
+    }
+
+    .social-link {
+      width: 36px;
+      height: 36px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background var(--transition);
+      text-decoration: none;
+    }
+
+    .social-link:hover { background: var(--teal); }
+
+    .social-link svg {
+      width: 16px;
+      height: 16px;
+      fill: rgba(255,255,255,0.8);
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .hero-container { grid-template-columns: 1fr; gap: 2.5rem; }
+      .hero-card { display: none; }
+      .conditions-layout, .about-layout { grid-template-columns: 1fr; gap: 2.5rem; }
+      .contact-layout { grid-template-columns: 1fr; gap: 2.5rem; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .hero-stats { gap: 1.5rem; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .about-float { display: none; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+    }
+  </style>
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "Fry Chiropractic",
+    "alternateName": "Fox Chiropractic & Sports Rehab",
+    "url": "https://fry-chiropractic-site.vercel.app",
+    "telephone": "(949) 830-3539",
+    "email": "dcfrydc@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "31501 Rancho Viejo Road, Suite 102",
+      "addressLocality": "San Juan Capistrano",
+      "addressRegion": "CA",
+      "postalCode": "92675",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+        "opens": "09:30",
+        "closes": "18:00"
+      }
+    ],
+    "medicalSpecialty": "Chiropractic",
+    "priceRange": "$$",
+    "areaServed": ["San Juan Capistrano","San Clemente","Dana Point","Mission Viejo"]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="#hero" class="logo" aria-label="Fry Chiropractic – Home">
+        <img src="assets/images/logo.webp" alt="Fry Chiropractic logo" width="44" height="50" loading="eager">
+        <div class="logo-text">
+          <span class="logo-name">Fry Chiropractic</span>
+          <span class="logo-tagline">San Juan Capistrano, CA</span>
+        </div>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul class="nav-links" role="list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#conditions">Conditions</a></li>
+          <li><a href="#about">About Dr. Fry</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact" class="nav-cta">Contact Us</a></li>
+        </ul>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" aria-hidden="true">
+    <ul role="list">
+      <li><a href="#services" tabindex="-1">Services</a></li>
+      <li><a href="#conditions" tabindex="-1">Conditions Treated</a></li>
+      <li><a href="#about" tabindex="-1">About Dr. Fry</a></li>
+      <li><a href="#testimonials" tabindex="-1">Testimonials</a></li>
+      <li><a href="#contact" tabindex="-1">Contact</a></li>
+    </ul>
+    <a href="tel:9498303539" class="mobile-cta" tabindex="-1">Call (949) 830-3539</a>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="hero" aria-label="Hero">
+      <div class="hero-container">
+        <div class="hero-content fade-in-up">
+          <div class="hero-badge">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+            Over 25 Years of Experience
+          </div>
+          <h1 class="hero-title">
+            Your <em>Pain-Free Life</em>, Just Around the Corner
+          </h1>
+          <p class="hero-desc">
+            Dr. Daniel Fry, D.C. provides comprehensive chiropractic care and sports rehab for South Orange County. Compassionate, expert treatment personalized for your needs.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn-primary" aria-label="Request an appointment">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Request Appointment
+            </a>
+            <a href="tel:9498303539" class="btn-outline" aria-label="Call (949) 830-3539">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.18 2 2 0 0 1 3.61 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.5a16 16 0 0 0 5.59 5.59l.96-.96a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              (949) 830-3539
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="hero-stat-num">25+</div>
+              <div class="hero-stat-label">Years Experience</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-num">10+</div>
+              <div class="hero-stat-label">Services Offered</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-num">4</div>
+              <div class="hero-stat-label">Cities Served</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card fade-in-up delay-200">
+          <div class="hero-card-header">
+            <div class="hero-card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Comprehensive Care</h3>
+          </div>
+          <ul class="hero-card-list" role="list">
+            <li>Chiropractic Adjustments</li>
+            <li>Spinal Decompression (DRX9000)</li>
+            <li>Sports &amp; Auto Injury Treatment</li>
+            <li>Therapeutic Massage</li>
+            <li>Pain Relief &amp; Neuropathy</li>
+            <li>Nutritional Counseling</li>
+          </ul>
+          <div class="hero-hours">
+            <strong>Office Hours:</strong><br>
+            Mon–Fri: 9:30 AM – 6:00 PM<br>
+            Sat–Sun: Closed
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" aria-labelledby="services-heading">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="section-label">What We Offer</span>
+          <h2 class="section-title" id="services-heading">Our Chiropractic Services</h2>
+          <p class="section-desc">From spinal adjustments to advanced pain management technology, we offer a full range of treatments to restore your health and vitality.</p>
+        </div>
+        <div class="services-grid">
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M8 6l4-4 4 4M8 18l4 4 4-4"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <h3>Adjustments &amp; Manipulation</h3>
+            <p>Precise chiropractic spinal adjustments to restore proper alignment, relieve pain, and improve overall function.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <h3>Pain Relief &amp; Neuropathy</h3>
+            <p>Targeted treatment for nerve-related pain conditions including neuropathy, offering lasting relief without drugs.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3H3v7a6 6 0 0 0 6 6h6a6 6 0 0 0 6-6V3z"/><line x1="12" y1="16" x2="12" y2="21"/><line x1="8" y1="21" x2="16" y2="21"/></svg>
+            </div>
+            <h3>Spinal Decompression</h3>
+            <p>Advanced DRX9000 spinal decompression therapy for disc herniations, sciatica, and chronic back pain.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3>Therapeutic Massage</h3>
+            <p>Professional massage therapy to reduce muscle tension, improve circulation, and complement your chiropractic treatment.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/></svg>
+            </div>
+            <h3>Physical Therapy Modalities</h3>
+            <p>Ultrasound, interferential electro-therapy, electrical muscle stimulation, and cold laser therapy for accelerated healing.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3>Synaptic Pain Management</h3>
+            <p>FDA-cleared non-invasive, drug-free technology for acute and chronic pain relief — proven safe, effective, and without side effects.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <h3>Custom Foot Orthotics</h3>
+            <p>Personalized orthotic devices crafted for your unique foot structure to support alignment and reduce pain throughout the body.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22V12m0 0C12 7.5 7 4 3 6m9 6c0-4.5 5-8 9-6M3 6c0 6 4 10 9 10M21 6c0 6-4 10-9 10"/></svg>
+            </div>
+            <h3>Nutritional Counseling</h3>
+            <p>Dietary guidance and nutritional medicine to support healing, wellness, and long-term health goals from Dr. Fry's extensive expertise.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+            </div>
+            <h3>Cryotherapy</h3>
+            <p>Cold therapy treatments to reduce inflammation, speed post-treatment recovery, and relieve acute pain.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+            </div>
+            <h3>Spinal/Postural Bracing</h3>
+            <p>Custom support devices to improve spinal alignment and posture during recovery and daily activities.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONDITIONS -->
+    <section id="conditions" aria-labelledby="conditions-heading">
+      <div class="section-inner">
+        <div class="conditions-layout">
+          <div>
+            <span class="section-label">Injuries &amp; Conditions</span>
+            <h2 class="section-title" id="conditions-heading">We Treat a Wide Range of Conditions</h2>
+            <p class="section-desc">Whether you're dealing with chronic pain, a sports injury, or an auto accident, Dr. Fry has the expertise to help you recover.</p>
+            <ul class="conditions-list" role="list">
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                Back and Neck Pain
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                Sports Injuries
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                Auto Injuries
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                Workers Compensation Claims
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                Personal Injuries
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M12 4v1m0 14v1M4 12H3m18 0h-1m-2.05-6.95-.71.71M6.76 17.24l-.71.71m0-12.72.71.71m11.19 11.19-.71.71"/></svg>
+                Headaches &amp; Migraines
+              </li>
+            </ul>
+          </div>
+          <div class="philosophy-card">
+            <blockquote>
+              "Chiropractic care is more than just making the pain disappear. It is about learning, understanding and taking care of your body to improve your quality of life."
+            </blockquote>
+            <cite>— Dr. Daniel Fry, D.C.</cite>
+            <div class="areas-served">
+              <p>Service Areas</p>
+              <div class="area-tags">
+                <span class="area-tag">San Juan Capistrano</span>
+                <span class="area-tag">San Clemente</span>
+                <span class="area-tag">Dana Point</span>
+                <span class="area-tag">Mission Viejo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="section-inner">
+        <div class="about-layout">
+          <div class="about-image-wrap">
+            <div class="about-image-card">
+              <div class="about-image-avatar">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </div>
+              <div class="about-image-name">Dr. Daniel Fry</div>
+              <div class="about-image-title">D.C. &nbsp;|&nbsp; FIACA &nbsp;|&nbsp; QME</div>
+            </div>
+            <div class="about-float" aria-hidden="true">
+              <div class="about-float-num">25+</div>
+              <div class="about-float-text">Years of Practice</div>
+            </div>
+          </div>
+          <div>
+            <span class="section-label">Meet Your Doctor</span>
+            <h2 class="section-title" id="about-heading">Dr. Daniel Fry, D.C.</h2>
+            <p style="font-size:1rem;color:var(--text-light);line-height:1.8;margin-bottom:1.5rem;">
+              Dr. Daniel Fry graduated from Cleveland Chiropractic College in Los Angeles in 1985, following studies at California State University, Northridge (on an athletic scholarship) and San Diego State University. After practicing in Woodland Hills for 7 years, he relocated to South Orange County in 1992, where he has been serving patients for over 25 years with a focus on nutritional medicine and sports-related injuries.
+            </p>
+
+            <div class="about-credentials">
+              <div class="credential-item">
+                <div class="credential-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+                <div class="credential-text">
+                  <h4>Fellow – International Academy of Clinical Acupuncture</h4>
+                  <p>FIACA designation for advanced acupuncture clinical expertise</p>
+                </div>
+              </div>
+              <div class="credential-item">
+                <div class="credential-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </div>
+                <div class="credential-text">
+                  <h4>Qualified Medical Evaluator (QME)</h4>
+                  <p>Appointed by CA State Division of Workers Compensation – Industrial Medical Council</p>
+                </div>
+              </div>
+              <div class="credential-item">
+                <div class="credential-icon">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0 1 12 2.944a11.955 11.955 0 0 1-8.618 3.04A12.02 12.02 0 0 0 3 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                </div>
+                <div class="credential-text">
+                  <h4>Certified Industrial Disability Examiner</h4>
+                  <p>Workers' compensation expertise and medical-legal reporting</p>
+                </div>
+              </div>
+            </div>
+
+            <h3 style="font-size:0.85rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text-light);margin-bottom:0.75rem;">Education</h3>
+            <ul class="education-list" role="list">
+              <li>Cleveland Chiropractic College, Los Angeles – D.C., 1985</li>
+              <li>California State University, Northridge – Athletic Scholarship</li>
+              <li>San Diego State University</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="section-label">Patient Reviews</span>
+          <h2 class="section-title" id="testimonials-heading">What Our Patients Say</h2>
+          <p class="section-desc">Hear from patients who've experienced the difference compassionate, expert chiropractic care can make.</p>
+        </div>
+        <div class="testimonials-grid">
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 stars">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="testimonial-quote">"Dr. Fry is compassionate, competent and has extensive knowledge in alternative medicine."</p>
+            <p class="testimonial-author">Donna Vigil, R.N.</p>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 stars">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="testimonial-quote">"Within just a few treatments with the SynaptiGenics device, I noticed dramatic reduction in overall pain."</p>
+            <p class="testimonial-author">Mary A.</p>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 stars">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="testimonial-quote">"My chiropractor for more than 20 years, I trust his judgment completely."</p>
+            <p class="testimonial-author">Trudy B., School Administrator SVUSD</p>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 stars">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="testimonial-quote">"He is friendly, knowledgeable and caring. He takes the time to listen to your problems."</p>
+            <p class="testimonial-author">Mike B., Retired Firefighter</p>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 stars">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="testimonial-quote">"Once he is completed with adjusting my spine I feel well balanced, energetic, and ready for another shift."</p>
+            <p class="testimonial-author">Rich K., Firefighter OCFA</p>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 stars">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <p class="testimonial-quote">"He is not only very knowledgeable, but he conveys information clearly so you understand your condition."</p>
+            <p class="testimonial-author">Jeannie Gonzalez</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="section-label">Get In Touch</span>
+          <h2 class="section-title" id="contact-heading">Schedule Your Appointment</h2>
+          <p class="section-desc">Ready to start your journey to a pain-free life? Contact us today — new patients are always welcome.</p>
+        </div>
+        <div class="contact-layout">
+          <div class="contact-info-card">
+            <div class="info-item">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.18 2 2 0 0 1 3.61 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.5a16 16 0 0 0 5.59 5.59l.96-.96a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="info-content">
+                <h4>Phone</h4>
+                <a href="tel:9498303539">(949) 830-3539</a>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="info-content">
+                <h4>Email</h4>
+                <a href="mailto:dcfrydc@gmail.com">dcfrydc@gmail.com</a>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="info-content">
+                <h4>Address</h4>
+                <p>31501 Rancho Viejo Road, Suite 102<br>San Juan Capistrano, CA 92675</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div class="info-content">
+                <h4>Office Hours</h4>
+                <div class="hours-grid">
+                  <div class="hours-row open"><span>Monday – Friday</span><span>9:30 AM – 6:00 PM</span></div>
+                  <div class="hours-row"><span>Saturday</span><span>Closed</span></div>
+                  <div class="hours-row"><span>Sunday</span><span>Closed</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="insurance-note">
+              <strong>Insurance &amp; Payment:</strong> Our staff will submit insurance forms and maximize your benefits. We accept cash, check, and all major credit cards.
+            </div>
+          </div>
+
+          <div class="contact-form-wrap">
+            <h3>Request an Appointment</h3>
+            <p>Fill out the form below and we'll get back to you shortly.</p>
+            <form action="https://formspree.io/f/xyzformspree" method="POST" novalidate aria-label="Appointment request form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="firstName">First Name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="firstName" name="firstName" placeholder="Jane" required autocomplete="given-name">
+                </div>
+                <div class="form-group">
+                  <label for="lastName">Last Name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="lastName" name="lastName" placeholder="Smith" required autocomplete="family-name">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone">Phone Number <span aria-hidden="true">*</span></label>
+                  <input type="tel" id="phone" name="phone" placeholder="(949) 555-0000" required autocomplete="tel">
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email" placeholder="jane@example.com" autocomplete="email">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="service">Service of Interest</label>
+                <select id="service" name="service">
+                  <option value="">Select a service...</option>
+                  <option value="adjustments">Adjustments &amp; Manipulation</option>
+                  <option value="pain-relief">Pain Relief &amp; Neuropathy</option>
+                  <option value="spinal-decompression">Spinal Decompression</option>
+                  <option value="massage">Therapeutic Massage</option>
+                  <option value="sports-injury">Sports Injury</option>
+                  <option value="auto-injury">Auto Injury</option>
+                  <option value="workers-comp">Workers Compensation</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Tell us about your condition or any questions you have..."></textarea>
+              </div>
+              <button type="submit" class="btn-submit">Send Request</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo-text">Fry Chiropractic</div>
+          <div class="footer-logo-sub">Fox Chiropractic &amp; Sports Rehab</div>
+          <p>Providing quality chiropractic care and sports rehabilitation to South Orange County for over 25 years. Expert treatment, compassionate care.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Adjustments &amp; Manipulation</a></li>
+            <li><a href="#services">Spinal Decompression</a></li>
+            <li><a href="#services">Pain Relief &amp; Neuropathy</a></li>
+            <li><a href="#services">Therapeutic Massage</a></li>
+            <li><a href="#services">Nutritional Counseling</a></li>
+            <li><a href="#services">Custom Foot Orthotics</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-row">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.18 2 2 0 0 1 3.61 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.5a16 16 0 0 0 5.59 5.59l.96-.96a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:9498303539" style="color:rgba(255,255,255,0.75);text-decoration:none;">(949) 830-3539</a>
+          </div>
+          <div class="footer-contact-row">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:dcfrydc@gmail.com" style="color:rgba(255,255,255,0.75);text-decoration:none;">dcfrydc@gmail.com</a>
+          </div>
+          <div class="footer-contact-row">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>31501 Rancho Viejo Rd, Ste 102<br>San Juan Capistrano, CA 92675</span>
+          </div>
+          <div class="footer-contact-row">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Mon–Fri: 9:30 AM – 6:00 PM</span>
+          </div>
+        </div>
+      </div>
+      <hr class="footer-divider">
+      <div class="footer-bottom">
+        <p>&copy; 2026 Fry Chiropractic. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="https://www.facebook.com/DanielFryDC/" class="social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/danielfrydc" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JS -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>

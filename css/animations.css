@@ -1,0 +1,140 @@
+/* ============================================
+   Fry Chiropractic – Animations
+   Loaded non-blocking via media="print" onload
+   ============================================ */
+
+/* ── BASE ANIMATION CLASSES ── */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.fade-in-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-in {
+  opacity: 0;
+  transition: opacity 0.65s ease;
+}
+
+.fade-in.visible { opacity: 1; }
+
+.scale-in {
+  opacity: 0;
+  transform: scale(0.94);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.scale-in.visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* ── STAGGER DELAYS ── */
+.delay-100 { transition-delay: 0.1s; }
+.delay-200 { transition-delay: 0.2s; }
+.delay-300 { transition-delay: 0.3s; }
+.delay-400 { transition-delay: 0.4s; }
+.delay-500 { transition-delay: 0.5s; }
+
+/* ── HERO SPECIFIC ── */
+#hero .hero-content { animation: heroEntry 0.9s ease forwards; }
+#hero .hero-card { animation: heroEntry 0.9s 0.25s ease forwards; opacity: 0; }
+
+@keyframes heroEntry {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ── PULSE GLOW (CTA button) ── */
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 4px 20px rgba(0,0,0,0.2); }
+  50% { box-shadow: 0 4px 30px rgba(45,138,122,0.6); }
+}
+
+/* ── FLOAT ANIMATION ── */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.about-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* ── SERVICE CARD ENTRANCE ── */
+.service-card {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.service-card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── TESTIMONIAL ENTRANCE ── */
+.testimonial-card {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.5s ease, transform 0.5s ease, background 0.3s ease;
+}
+
+.testimonial-card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── CREDENTIAL ENTRANCE ── */
+.credential-item {
+  opacity: 0;
+  transform: translateX(-16px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.credential-item.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ── CONDITIONS LIST ── */
+.conditions-list li {
+  opacity: 0;
+  transform: translateX(-12px);
+  transition: opacity 0.45s ease, transform 0.45s ease, background 0.3s ease, border-color 0.3s ease;
+}
+
+.conditions-list li.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* ── REDUCED MOTION OVERRIDE ── */
+@media (prefers-reduced-motion: reduce) {
+  .fade-in-up,
+  .fade-in,
+  .scale-in,
+  .service-card,
+  .testimonial-card,
+  .credential-item,
+  .conditions-list li {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+
+  #hero .hero-content,
+  #hero .hero-card {
+    opacity: 1 !important;
+    animation: none !important;
+  }
+
+  .about-float {
+    animation: none !important;
+  }
+}
